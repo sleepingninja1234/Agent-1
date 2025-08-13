@@ -1,0 +1,37 @@
+{
+  "url": "https://example.com",
+  "title": "Example Domain",
+  "title_length": 14,
+  "title_length_ok": false,
+  "meta_description": null,
+  "meta_description_length": 0,
+  "meta_description_ok": false,
+  "h1_count": 1,
+  "h1_texts": [
+    "Example Domain"
+  ],
+  "h2_count": 0,
+  "h3_count": 0,
+  "word_count": 30,
+  "image_count": 0,
+  "images_with_alt": 0,
+  "images_alt_coverage_pct": 0.0,
+  "internal_links": 0,
+  "external_links": 1,
+  "canonical_url": null,
+  "robots_meta": null,
+  "og_tags_present": false,
+  "ld_json_present": false,
+  "lang_attr": null,
+  "issues": [
+    "Title length (14 chars) is not ideal (50-60 chars).",
+    "Missing meta description.",
+    "Low word count detected (30 words). Consider adding more content.",
+    "No images found on the page.",
+    "Missing canonical URL.",
+    "Missing robots meta tag.",
+    "Missing Open Graph (OG) tags.",
+    "Missing LD+JSON (Schema Markup).",
+    "Missing 'lang' attribute in <html> tag."
+  ]
+}

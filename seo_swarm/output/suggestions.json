@@ -1,0 +1,88 @@
+{
+  "title": {
+    "rationale": "The title tag is too short and doesn't accurately reflect page content.  Ideal length is between 50-60 characters to improve click-through rates and provide more context to search engines.",
+    "examples": [
+      "Example Domain: Your Trusted Source for [Keyword]",
+      "High-Quality [Product/Service] from Example Domain",
+      "[Benefit] with Example Domain - [Keyword]"
+    ],
+    "next_actions": [
+      "Rewrite title tag to be more descriptive and keyword-rich",
+      "Ensure the title accurately reflects page content",
+      "Keep the title under 60 characters"
+    ]
+  },
+  "meta_description": {
+    "rationale": "A meta description is crucial for attracting users from search engine results pages (SERPs). It provides a concise summary of your webpage's content and influences click-through rates.",
+    "examples": [
+      "Discover high-quality products and services at Example Domain. We offer [brief list of key features/benefits]. Visit us today!",
+      "Example Domain provides trusted solutions for [problem/need].  Learn more about our innovative approach and exceptional customer support."
+    ],
+    "next_actions": [
+      "Write a compelling meta description (150-160 characters)",
+      "Include relevant keywords in the meta description",
+      "Make it compelling to encourage clicks"
+    ]
+  },
+  "headings": {
+    "rationale": "Using headings (H1-H6) structures content, improves readability, and helps search engines understand the page's hierarchy and topic.",
+    "examples": [
+      "<h1>Example Domain: Your Trusted Source for [Keyword]</h1>",
+      "<h2>[Subtopic 1]</h2>",
+      "<h3>[Subtopic 2]</h3>"
+    ],
+    "next_actions": [
+      "Add more H2 and H3 headings to structure content",
+      "Use headings to break up long text blocks",
+      "Ensure heading text accurately reflects content"
+    ]
+  },
+  "content_depth": {
+    "rationale": "The current word count is too low, resulting in a lack of in-depth content to fully satisfy user search intent and improve rankings.",
+    "examples": [],
+    "next_actions": [
+      "Expand content significantly (add at least 300 words)",
+      "Add more details and information about the topic",
+      "Incorporate relevant keywords naturally"
+    ]
+  },
+  "images_alt": {
+    "rationale": "Images without alt text are inaccessible to visually impaired users and are not considered by search engines for image searches and indexing.",
+    "examples": [],
+    "next_actions": [
+      "Add relevant images to the page",
+      "Write descriptive alt text for each image",
+      "Use alt text to incorporate relevant keywords"
+    ]
+  },
+  "links_internal": {
+    "rationale": "Internal links improve website navigation, distribute link equity, and help search engines understand the site's architecture.",
+    "examples": [],
+    "next_actions": [
+      "Add internal links to other relevant pages on the website",
+      "Use descriptive anchor text for internal links"
+    ]
+  },
+  "canonical_robots": {
+    "rationale": "A canonical URL tells search engines which URL to index, preventing duplicate content issues.  The robots meta tag controls how search engines crawl and index the page.",
+    "examples": [],
+    "next_actions": [
+      "Add a canonical URL tag",
+      "Add a robots meta tag (e.g., robots=\"index, follow\")"
+    ]
+  },
+  "social_tags": {
+    "rationale": "Open Graph (OG) tags allow you to customize how your webpage appears when shared on social media platforms.",
+    "examples": [],
+    "next_actions": [
+      "Add Open Graph (OG) tags to improve social media sharing"
+    ]
+  },
+  "schema": {
+    "rationale": "Schema markup helps search engines understand the content on your webpage, leading to rich snippets in SERPs and potentially improved rankings.",
+    "examples": [],
+    "next_actions": [
+      "Add Schema markup (e.g., using JSON-LD) to improve search engine understanding of content"
+    ]
+  }
+}
